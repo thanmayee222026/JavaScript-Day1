@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo">Hello web</p>
+    <button type="button" onclick="document.getElementById('demo').innerHTML='welcome'">Click</button>
+<br>
+<br>
+
+
+    <button  onclick="document.getElementById('myImage').src='b.png'">display image b</button>
+    <img id="myImage" src="a.png" style="width:100px">
+    <button  onclick="document.getElementById('myImage').src='a.png'">display image a</button>
+<br>
+<br>
+
+<h2 id="demo1">Heading 2</h2>
+<button type="button" onclick="document.getElementById('demo1').style.dispaly='none'">Change the color</button>
+<br>
+<br>
+<h5 id="demo2" style="display:none;">Some text</h5>
+<button type="button" onclick="document.getElementById('demo2').style.dispaly='block'">Show the text</button>
+
+
+</body>
+</html>
